@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="Milk Dashboard — Generate bill for daily utility like milk.">
+  <title>Milk Dashboard — Generate bill for daily utility like milk.</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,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) format('woff2');}
+    svg { font-family: 'JetBrains Mono', monospace; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    
+    @keyframes prjPop {
+      0%, 10.5% { opacity: 0.25; transform: scale(0.92); }
+      18.5%, 88% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0.25; transform: scale(0.92); }
+    }
+    .prj { transform-box: fill-box; transform-origin: center; animation: prjPop 12s ease-out infinite; }
+    @keyframes pBadge {
+      0%, 14.5% { opacity: 0; transform: scale(0.5); }
+      20.5%, 88% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.5); }
+    }
+    .pb { transform-box: fill-box; transform-origin: center; animation: pBadge 12s ease-out infinite; }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  
+    <g class="prj">
+      <rect x="0.5" y="0.5" width="629" height="215" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+      <rect class="pb" x="34" y="34" width="16" height="16" rx="4" fill="#9A1218"/>
+      <text x="62" y="48" font-size="20" font-weight="700" fill="#FBF3EC">Milk Dashboard</text>
+
+      <g class="pb" transform="translate(568, 34)">
+        <rect x="0" y="0" width="8" height="8" rx="2" fill="#5A0D12"/>
+        <rect x="11" y="0" width="8" height="8" rx="2" fill="#E1141A"/>
+        <rect x="11" y="11" width="8" height="8" rx="2" fill="#9A1218"/>
+      </g>
+
+      <line x1="34" y1="68" x2="596" y2="68" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="34" y="102" font-size="14" font-weight="400" fill="#A98F8B">Generate bill for daily utility like milk.</text>
+
+      <circle cx="592" cy="178" r="5.5" fill="#E1141A"/>
+      <text x="580" y="182" font-size="12.5" font-weight="700" fill="#FBF3EC" text-anchor="end">TypeScript</text>
+
+      
+      <rect x="34" y="166" width="128" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="98" y="182" font-size="11.5" font-weight="400" fill="#A98F8B" text-anchor="middle">Bill Generator</text>
+      <rect x="170" y="166" width="75" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="207.5" y="182" font-size="11.5" font-weight="400" fill="#A98F8B" text-anchor="middle">Utility</text>
+    </g>
+  
+</svg>

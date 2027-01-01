@@ -1,0 +1,124 @@
+{
+  "username": "valay30",
+  "name": "VALAY",
+  "role": "Full Stack Developer",
+  "location": "Himatnagar, India",
+  "photo": "profile/20260508_092055.jpg",
+  "photoCrop": {
+    "x": 0.31,
+    "y": 0.23,
+    "size": 0.38
+  },
+  "about": [
+    {
+      "message": "Implementing payment integration in POS software",
+      "date": "Present"
+    },
+    {
+      "message": "Learning API optimization to reduce calls & cost",
+      "date": "Ongoing"
+    },
+    {
+      "message": "Built and deployed foreign client delivery website",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "GCP", "icon": "googlecloud" },
+    { "name": "Blockchain", "icon": "blockchain" },
+    { "name": "Postgres", "icon": "postgresql" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Canva", "icon": "canva" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "CSS", "icon": "css" }
+  ],
+  "projects": [
+    {
+      "id": "wishflow",
+      "name": "WishFlow",
+      "url": "https://github.com/valay30/WishFlow",
+      "description": "Save products from any website, organize them into beautiful collections, and share your wishlist with friends & family.",
+      "language": "JavaScript",
+      "tags": ["Wishlist", "Collections", "Sharing"]
+    },
+    {
+      "id": "plaintool",
+      "name": "Plaintool",
+      "url": "https://github.com/valay30/Plaintool",
+      "description": "Free utilities for PDFs, images, text, diagrams and everyday life. Your files never leave your browser.",
+      "language": "TypeScript",
+      "tags": ["Simple tools", "Zero clutter"]
+    },
+    {
+      "id": "dataflow",
+      "name": "DataFlow",
+      "url": "https://github.com/valay30/kafka-solr-project",
+      "description": "Real Time Analytics & Reporting Dashboard.",
+      "language": "Apache Kafka & Solr",
+      "tags": ["Streaming", "Indexing", "Real-time"]
+    },
+    {
+      "id": "milk-dashboard",
+      "name": "Milk Dashboard",
+      "url": "https://github.com/valay30/milk-dashboard",
+      "description": "Generate bill for daily utility like milk.",
+      "language": "TypeScript",
+      "tags": ["Bill Generator", "Utility"]
+    }
+  ],
+  "links": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@valay_30",
+      "url": "https://www.instagram.com/valay_30",
+      "icon": "instagram"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@valay30",
+      "url": "https://github.com/valay30",
+      "icon": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/valay30",
+      "url": "https://www.linkedin.com/in/valay30/",
+      "icon": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "patelvalay308@gmail.com",
+      "url": "mailto:patelvalay308@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>valay30 — GitHub Profile Cards Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    body.light { background: #F5ECE4; color: #1E0B0C; }
+    body.dark  { background: #0D0607; color: #FBF3EC; }
+    .bar {
+      max-width: 896px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .bar h1 { font-size: 16px; margin: 0; }
+    .toggle {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      font: inherit;
+      font-size: 13px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid currentColor;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+    }
+    button.active {
+      background: #E1141A;
+      border-color: #E1141A;
+      color: #fff;
+      font-weight: 700;
+    }
+    .readme {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 24px;
+      border-radius: 16px;
+      border: 1px solid;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    body.light .readme { background: #FFFFFF; border-color: #EAD3CC; }
+    body.dark  .readme { background: #0D1117; border-color: #2E1A1C; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: stretch;
+    }
+    .row a, .row img { display: block; }
+    .full { width: 100%; height: auto; display: block; }
+    .half { width: 49%; }
+    .quarter { width: 23.5%; }
+    .half img, .quarter img { width: 100%; height: auto; display: block; }
+  </style>
+</head>
+<body class="light">
+  <div class="bar">
+    <h1>valay30 · GitHub Profile Preview (896px README width)</h1>
+    <div class="toggle">
+      <button id="btnLight" class="active" onclick="setMode('light')">Light</button>
+      <button id="btnDark" onclick="setMode('dark')">Dark</button>
+    </div>
+  </div>
+
+  <main class="readme" id="readme"></main>
+
+  <script>
+    const projects = [
+      { id: 'wishflow', url: 'https://github.com/valay30/WishFlow', alt: 'WishFlow' },
+      { id: 'plaintool', url: 'https://github.com/valay30/Plaintool', alt: 'Plaintool' },
+      { id: 'dataflow', url: 'https://github.com/valay30/kafka-solr-project', alt: 'DataFlow' },
+      { id: 'milk-dashboard', url: 'https://github.com/valay30/milk-dashboard', alt: 'Milk Dashboard' },
+    ];
+    const links = [
+      { id: 'instagram', url: 'https://www.instagram.com/valay_30', alt: 'Instagram' },
+      { id: 'github', url: 'https://github.com/valay30', alt: 'GitHub' },
+      { id: 'linkedin', url: 'https://www.linkedin.com/in/valay30/', alt: 'LinkedIn' },
+      { id: 'email', url: 'mailto:patelvalay308@gmail.com', alt: 'Email' },
+    ];
+
+    function setMode(mode) {
+      document.body.className = mode;
+      document.getElementById('btnLight').classList.toggle('active', mode === 'light');
+      document.getElementById('btnDark').classList.toggle('active', mode === 'dark');
+      const v = Date.now();
+      const src = (name) => `cards/${name}-${mode}.svg?v=${v}`;
+      document.getElementById('readme').innerHTML = `
+        <img class="full" src="${src('header')}" alt="Header" />
+        <img class="full" src="${src('about')}" alt="About" />
+        <img class="full" src="${src('stack')}" alt="Stack" />
+        <div class="row">
+          <div class="half"><img src="${src('stats')}" alt="Stats" /></div>
+          <div class="half"><img src="${src('languages')}" alt="Languages" /></div>
+        </div>
+        <img class="full" src="${src('streak')}" alt="Streak" />
+        <img class="full" src="${src('projects-heading')}" alt="Projects" />
+        <div class="row">
+          ${projects.slice(0,2).map(p => `<a class="half" href="${p.url}" target="_blank" rel="noreferrer"><img src="${src('project-' + p.id)}" alt="${p.alt}" /></a>`).join('')}
+        </div>
+        <div class="row">
+          ${projects.slice(2,4).map(p => `<a class="half" href="${p.url}" target="_blank" rel="noreferrer"><img src="${src('project-' + p.id)}" alt="${p.alt}" /></a>`).join('')}
+        </div>
+        <div class="row">
+          ${links.map(l => `<a class="quarter" href="${l.url}" target="_blank" rel="noreferrer"><img src="${src('link-' + l.id)}" alt="${l.alt}" /></a>`).join('')}
+        </div>
+        <img class="full" src="${src('footer')}" alt="Footer" />
+      `;
+    }
+    setMode('light');
+  </script>
+</body>
+</html>
