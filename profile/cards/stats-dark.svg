@@ -126,185 +126,97 @@
         .blk13 { animation: drop13 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
+      @keyframes num1 {
+        0%, 7.1% { opacity: 0; transform: translateY(6px); }
+        11.6%, 88% { opacity: 1; transform: translateY(0); }
+        94%, 100% { opacity: 0; transform: translateY(6px); }
+      }
+      .num1 { animation: num1 12s ease-out infinite; }
+    
+
         @keyframes drop14 {
-          0%, 5.1% { opacity: 0; transform: translateY(-28px); }
-          10.6%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 4.8% { opacity: 0; transform: translateY(-28px); }
+          10.3%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk14 { animation: drop14 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
+      @keyframes num2 {
+        0%, 7.7% { opacity: 0; transform: translateY(6px); }
+        12.2%, 88% { opacity: 1; transform: translateY(0); }
+        94%, 100% { opacity: 0; transform: translateY(6px); }
+      }
+      .num2 { animation: num2 12s ease-out infinite; }
+    
+
         @keyframes drop15 {
-          0%, 6.0% { opacity: 0; transform: translateY(-28px); }
-          11.5%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 7.2% { opacity: 0; transform: translateY(-28px); }
+          12.7%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk15 { animation: drop15 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
         @keyframes drop16 {
-          0%, 6.9% { opacity: 0; transform: translateY(-28px); }
-          12.4%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 8.1% { opacity: 0; transform: translateY(-28px); }
+          13.6%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk16 { animation: drop16 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
-      @keyframes num1 {
-        0%, 9.8% { opacity: 0; transform: translateY(6px); }
-        14.3%, 88% { opacity: 1; transform: translateY(0); }
+      @keyframes num3 {
+        0%, 11.0% { opacity: 0; transform: translateY(6px); }
+        15.5%, 88% { opacity: 1; transform: translateY(0); }
         94%, 100% { opacity: 0; transform: translateY(6px); }
       }
-      .num1 { animation: num1 12s ease-out infinite; }
+      .num3 { animation: num3 12s ease-out infinite; }
     
 
         @keyframes drop17 {
-          0%, 4.8% { opacity: 0; transform: translateY(-28px); }
-          10.3%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 9.6% { opacity: 0; transform: translateY(-28px); }
+          15.1%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk17 { animation: drop17 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
         @keyframes drop18 {
-          0%, 5.7% { opacity: 0; transform: translateY(-28px); }
-          11.2%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 10.5% { opacity: 0; transform: translateY(-28px); }
+          16.0%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk18 { animation: drop18 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
         @keyframes drop19 {
-          0%, 6.6% { opacity: 0; transform: translateY(-28px); }
-          12.1%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 11.4% { opacity: 0; transform: translateY(-28px); }
+          16.9%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk19 { animation: drop19 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
         @keyframes drop20 {
-          0%, 7.5% { opacity: 0; transform: translateY(-28px); }
-          13.0%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 12.3% { opacity: 0; transform: translateY(-28px); }
+          17.8%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk20 { animation: drop20 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
         @keyframes drop21 {
-          0%, 8.4% { opacity: 0; transform: translateY(-28px); }
-          13.9%, 88% { opacity: 1; transform: translateY(0); }
+          0%, 13.2% { opacity: 0; transform: translateY(-28px); }
+          18.7%, 88% { opacity: 1; transform: translateY(0); }
           94%, 100% { opacity: 0; transform: translateY(-28px); }
         }
         .blk21 { animation: drop21 12s cubic-bezier(.25,.9,.3,1) infinite; }
       
 
-      @keyframes num2 {
-        0%, 11.3% { opacity: 0; transform: translateY(6px); }
-        15.8%, 88% { opacity: 1; transform: translateY(0); }
-        94%, 100% { opacity: 0; transform: translateY(6px); }
-      }
-      .num2 { animation: num2 12s ease-out infinite; }
-    
-
-        @keyframes drop22 {
-          0%, 7.2% { opacity: 0; transform: translateY(-28px); }
-          12.7%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk22 { animation: drop22 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop23 {
-          0%, 8.1% { opacity: 0; transform: translateY(-28px); }
-          13.6%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk23 { animation: drop23 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop24 {
-          0%, 9.0% { opacity: 0; transform: translateY(-28px); }
-          14.5%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk24 { animation: drop24 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop25 {
-          0%, 9.9% { opacity: 0; transform: translateY(-28px); }
-          15.4%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk25 { animation: drop25 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop26 {
-          0%, 10.8% { opacity: 0; transform: translateY(-28px); }
-          16.3%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk26 { animation: drop26 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-      @keyframes num3 {
-        0%, 13.7% { opacity: 0; transform: translateY(6px); }
-        18.2%, 88% { opacity: 1; transform: translateY(0); }
-        94%, 100% { opacity: 0; transform: translateY(6px); }
-      }
-      .num3 { animation: num3 12s ease-out infinite; }
-    
-
-        @keyframes drop27 {
-          0%, 9.6% { opacity: 0; transform: translateY(-28px); }
-          15.1%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk27 { animation: drop27 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop28 {
-          0%, 10.5% { opacity: 0; transform: translateY(-28px); }
-          16.0%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk28 { animation: drop28 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop29 {
-          0%, 11.4% { opacity: 0; transform: translateY(-28px); }
-          16.9%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk29 { animation: drop29 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop30 {
-          0%, 12.3% { opacity: 0; transform: translateY(-28px); }
-          17.8%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk30 { animation: drop30 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop31 {
-          0%, 13.2% { opacity: 0; transform: translateY(-28px); }
-          18.7%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk31 { animation: drop31 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
-        @keyframes drop32 {
-          0%, 14.1% { opacity: 0; transform: translateY(-28px); }
-          19.6%, 88% { opacity: 1; transform: translateY(0); }
-          94%, 100% { opacity: 0; transform: translateY(-28px); }
-        }
-        .blk32 { animation: drop32 12s cubic-bezier(.25,.9,.3,1) infinite; }
-      
-
       @keyframes num4 {
-        0%, 17.0% { opacity: 0; transform: translateY(6px); }
-        21.5%, 88% { opacity: 1; transform: translateY(0); }
+        0%, 16.1% { opacity: 0; transform: translateY(6px); }
+        20.6%, 88% { opacity: 1; transform: translateY(0); }
         94%, 100% { opacity: 0; transform: translateY(6px); }
       }
       .num4 { animation: num4 12s ease-out infinite; }
@@ -321,11 +233,6 @@
     <rect x="34" y="30" width="12" height="12" rx="3" fill="#E1141A"/>
     <text x="56" y="41" font-size="15" font-weight="700" fill="#A98F8B">stats</text>
     
-  <g transform="translate(508, 24)">
-    <rect x="0" y="0" width="90" height="22" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-    <rect x="8" y="8" width="6" height="6" rx="1.5" fill="#E1141A"/>
-    <text x="20" y="15" font-size="9.5" font-weight="400" fill="#A98F8B">Sample data</text>
-  </g>
     <line x1="34" y1="58" x2="596" y2="58" stroke="#2E1A1C" stroke-width="1"/>
     <line x1="40" y1="278" x2="590" y2="278" stroke="#2E1A1C" stroke-width="1.5"/>
     <rect class="blk0" x="83.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
@@ -339,37 +246,26 @@
 <rect class="blk8" x="83.0" y="116" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
 <rect class="blk9" x="83.0" y="98" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
 <rect class="blk10" x="83.0" y="80" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
-<text class="num0" x="107" y="70" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">412</text>
+<text class="num0" x="107" y="70" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">1067</text>
 <text x="107" y="304" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">Commits</text>
 <rect class="blk11" x="187.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk12" x="187.0" y="242" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk13" x="187.0" y="224" width="48" height="14" rx="3.5" fill="#9A1218"/>
-<rect class="blk14" x="187.0" y="206" width="48" height="14" rx="3.5" fill="#E1141A"/>
-<rect class="blk15" x="187.0" y="188" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
-<rect class="blk16" x="187.0" y="170" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
-<text class="num1" x="211" y="160" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">28</text>
+<rect class="blk12" x="187.0" y="242" width="48" height="14" rx="3.5" fill="#9A1218"/>
+<rect class="blk13" x="187.0" y="224" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
+<text class="num1" x="211" y="214" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">5</text>
 <text x="211" y="304" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">PRs</text>
-<rect class="blk17" x="291.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk18" x="291.0" y="242" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk19" x="291.0" y="224" width="48" height="14" rx="3.5" fill="#9A1218"/>
-<rect class="blk20" x="291.0" y="206" width="48" height="14" rx="3.5" fill="#E1141A"/>
-<rect class="blk21" x="291.0" y="188" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
-<text class="num2" x="315" y="178" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">14</text>
+<rect class="blk14" x="291.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
+<text class="num2" x="315" y="250" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">1</text>
 <text x="315" y="304" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">Issues</text>
-<rect class="blk22" x="395.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk23" x="395.0" y="242" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk24" x="395.0" y="224" width="48" height="14" rx="3.5" fill="#9A1218"/>
-<rect class="blk25" x="395.0" y="206" width="48" height="14" rx="3.5" fill="#E1141A"/>
-<rect class="blk26" x="395.0" y="188" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
-<text class="num3" x="419" y="178" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">19</text>
+<rect class="blk15" x="395.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
+<rect class="blk16" x="395.0" y="242" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
+<text class="num3" x="419" y="232" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">3</text>
 <text x="419" y="304" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">Stars</text>
-<rect class="blk27" x="499.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk28" x="499.0" y="242" width="48" height="14" rx="3.5" fill="#5A0D12"/>
-<rect class="blk29" x="499.0" y="224" width="48" height="14" rx="3.5" fill="#9A1218"/>
-<rect class="blk30" x="499.0" y="206" width="48" height="14" rx="3.5" fill="#E1141A"/>
-<rect class="blk31" x="499.0" y="188" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
-<rect class="blk32" x="499.0" y="170" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
-<text class="num4" x="523" y="160" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">24</text>
+<rect class="blk17" x="499.0" y="260" width="48" height="14" rx="3.5" fill="#5A0D12"/>
+<rect class="blk18" x="499.0" y="242" width="48" height="14" rx="3.5" fill="#5A0D12"/>
+<rect class="blk19" x="499.0" y="224" width="48" height="14" rx="3.5" fill="#9A1218"/>
+<rect class="blk20" x="499.0" y="206" width="48" height="14" rx="3.5" fill="#E1141A"/>
+<rect class="blk21" x="499.0" y="188" width="48" height="14" rx="3.5" fill="#FF5A5E"/>
+<text class="num4" x="523" y="178" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">24</text>
 <text x="523" y="304" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">Repos</text>
   
 </svg>
